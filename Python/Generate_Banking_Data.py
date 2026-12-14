@@ -49,17 +49,18 @@ def generate_branches():
 
     for i in range(1, TOTAL_BRANCHES + 1):
 
+        city = fake.city()
+
         branch = {
             "Branch_ID": f"BR{i:03d}",
-            "Branch_Name": f"{fake.city()} Banking Branch",
-            "City": fake.city(),
+            "Branch_Name": f"{city} Banking Branch",
+            "City": city,
             "Region": random.choice(regions)
         }
 
         branches.append(branch)
 
     return pd.DataFrame(branches)
-
 
 # Generate customer details
 def generate_customers(branch_df):
