@@ -527,4 +527,8 @@ The financial calculations and AI-generated insights are intended to demonstrate
 
 ---
 
+<<<<<<< HEAD
 ⭐ If you find this project interesting, consider starring the repository on GitHub.
+=======
+⭐ If you find this project interesting, consider starring the repository on GitHub.
+>>>>>>> 28fecbb (Update Banking Financial Risk Analytics Project)
